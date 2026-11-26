@@ -1,12 +1,12 @@
-# Daily Risk Snapshot — 2026-11-24
+# Daily Risk Snapshot — 2026-11-25
 
-**Best mover:** ABBV (+4.10%)
-**Worst mover:** AMD (-8.86%)
-**Top risk-adjusted performer (trailing 252 days):** JNJ (Sharpe 1.47)
+**Best mover:** META (+3.40%)
+**Worst mover:** NVDA (-3.91%)
+**Top risk-adjusted performer (trailing 252 days):** JNJ (Sharpe 1.37)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
-**⚠ Newly anomalous today:** ABBV — return moved more than 2 std. deviations from its prior 20-day mean.
-**99% VaR breaches today:** NVDA (historical: -5.86% vs VaR 5.84%)
+**No new anomaly flags today.**
+**No 99% VaR breaches today.**
 
 ## VaR model backtest (99%, all symbols)
 
