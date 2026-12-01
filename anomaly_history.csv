@@ -1,12 +1,4 @@
 trade_date,symbol,event
-2024-01-02,AAPL,newly_flagged
-2024-01-02,ABBV,newly_flagged
-2024-01-02,AMD,newly_flagged
-2024-01-02,INTC,newly_flagged
-2024-01-02,JNJ,newly_flagged
-2024-01-02,UNH,newly_flagged
-2024-01-02,XOM,newly_flagged
-2024-01-03,TSLA,newly_flagged
 2024-01-04,AMZN,newly_flagged
 2024-01-08,AAPL,newly_flagged
 2024-01-08,AMZN,newly_flagged
@@ -1020,3 +1012,4 @@ trade_date,symbol,event
 2026-11-23,GOOGL,newly_flagged
 2026-11-23,INTC,newly_flagged
 2026-11-24,ABBV,newly_flagged
+2026-11-30,GOOGL,newly_flagged

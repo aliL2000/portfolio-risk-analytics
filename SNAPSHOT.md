@@ -1,11 +1,11 @@
-# Daily Risk Snapshot — 2026-11-27
+# Daily Risk Snapshot — 2026-11-30
 
-**Best mover:** INTC (+5.38%)
-**Worst mover:** ABBV (-0.88%)
-**Top risk-adjusted performer (trailing 252 days):** JNJ (Sharpe 1.36)
+**Best mover:** GOOGL (+7.35%)
+**Worst mover:** WMT (-2.33%)
+**Top risk-adjusted performer (trailing 252 days):** XOM (Sharpe 1.33)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
-**No new anomaly flags today.**
+**⚠ Newly anomalous today:** GOOGL — return moved more than 2 std. deviations from its prior 20-day mean.
 **No 99% VaR breaches today.**
 
 ## VaR model backtest (99%, all symbols)
