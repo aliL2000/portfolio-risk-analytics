@@ -1,12 +1,12 @@
-# Daily Risk Snapshot — 2026-12-07
+# Daily Risk Snapshot — 2026-12-08
 
-**Best mover:** META (+3.98%)
-**Worst mover:** TSLA (-10.36%)
-**Top risk-adjusted performer (trailing 252 days):** JNJ (Sharpe 1.31)
+**Best mover:** CSCO (+5.76%)
+**Worst mover:** AMD (-2.27%)
+**Top risk-adjusted performer (trailing 252 days):** JNJ (Sharpe 1.32)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
-**⚠ Newly anomalous today:** TSLA — return moved more than 2 std. deviations from its prior 20-day mean.
-**99% VaR breaches today:** TSLA (ewma_normal: -10.36% vs VaR 9.00%), TSLA (historical: -10.36% vs VaR 7.56%)
+**⚠ Newly anomalous today:** MSFT — return moved more than 2 std. deviations from its prior 20-day mean.
+**No 99% VaR breaches today.**
 
 ## VaR model backtest (99%, all symbols)
 
