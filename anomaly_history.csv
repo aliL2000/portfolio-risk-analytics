@@ -1,5 +1,4 @@
 trade_date,symbol,event
-2024-01-12,UNH,newly_flagged
 2024-01-16,AMD,newly_flagged
 2024-01-18,AAPL,newly_flagged
 2024-01-19,AMD,newly_flagged
@@ -1010,3 +1009,4 @@ trade_date,symbol,event
 2026-12-08,MSFT,newly_flagged
 2026-12-10,AAPL,newly_flagged
 2026-12-10,JNJ,newly_flagged
+2026-12-11,XOM,newly_flagged
