@@ -1,12 +1,12 @@
-# Daily Risk Snapshot — 2026-12-11
+# Daily Risk Snapshot — 2026-12-14
 
-**Best mover:** META (+5.85%)
-**Worst mover:** XOM (-5.26%)
-**Top risk-adjusted performer (trailing 252 days):** AMD (Sharpe 1.17)
+**Best mover:** TSLA (+3.84%)
+**Worst mover:** INTC (-5.11%)
+**Top risk-adjusted performer (trailing 252 days):** CSCO (Sharpe 1.17)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
-**⚠ Newly anomalous today:** XOM — return moved more than 2 std. deviations from its prior 20-day mean.
-**99% VaR breaches today:** XOM (ewma_normal: -5.26% vs VaR 3.26%), XOM (historical: -5.26% vs VaR 4.38%)
+**No new anomaly flags today.**
+**No 99% VaR breaches today.**
 
 ## VaR model backtest (99%, all symbols)
 

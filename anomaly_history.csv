@@ -1,6 +1,4 @@
 trade_date,symbol,event
-2024-01-16,AMD,newly_flagged
-2024-01-18,AAPL,newly_flagged
 2024-01-19,AMD,newly_flagged
 2024-01-19,JPM,newly_flagged
 2024-01-23,JNJ,newly_flagged
