@@ -1,11 +1,11 @@
-# Daily Risk Snapshot — 2026-12-14
+# Daily Risk Snapshot — 2026-12-15
 
-**Best mover:** TSLA (+3.84%)
-**Worst mover:** INTC (-5.11%)
-**Top risk-adjusted performer (trailing 252 days):** CSCO (Sharpe 1.17)
+**Best mover:** AMD (+1.78%)
+**Worst mover:** NVDA (-3.56%)
+**Top risk-adjusted performer (trailing 252 days):** AMD (Sharpe 1.22)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
-**No new anomaly flags today.**
+**⚠ Newly anomalous today:** COST — return moved more than 2 std. deviations from its prior 20-day mean.
 **No 99% VaR breaches today.**
 
 ## VaR model backtest (99%, all symbols)
