@@ -1010,3 +1010,5 @@ trade_date,symbol,event
 2026-12-17,BAC,newly_flagged
 2026-12-17,JPM,newly_flagged
 2026-12-17,MSFT,newly_flagged
+2026-12-18,AAPL,newly_flagged
+2026-12-18,COST,newly_flagged
