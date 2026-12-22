@@ -1,11 +1,4 @@
 trade_date,symbol,event
-2024-01-23,JNJ,newly_flagged
-2024-01-24,ABBV,newly_flagged
-2024-01-24,WMT,newly_flagged
-2024-01-25,CSCO,newly_flagged
-2024-01-25,TSLA,newly_flagged
-2024-01-25,UNH,newly_flagged
-2024-01-25,XOM,newly_flagged
 2024-01-26,INTC,newly_flagged
 2024-01-26,V,newly_flagged
 2024-01-29,TSLA,newly_flagged

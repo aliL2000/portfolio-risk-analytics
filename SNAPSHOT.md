@@ -1,11 +1,11 @@
-# Daily Risk Snapshot — 2026-12-18
+# Daily Risk Snapshot — 2026-12-21
 
-**Best mover:** TSLA (+4.60%)
-**Worst mover:** UNH (-0.54%)
-**Top risk-adjusted performer (trailing 252 days):** AMD (Sharpe 1.56)
+**Best mover:** GE (+2.88%)
+**Worst mover:** AMD (-1.54%)
+**Top risk-adjusted performer (trailing 252 days):** AMD (Sharpe 1.52)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
-**⚠ Newly anomalous today:** AAPL, COST — return moved more than 2 std. deviations from its prior 20-day mean.
+**No new anomaly flags today.**
 **No 99% VaR breaches today.**
 
 ## VaR model backtest (99%, all symbols)
