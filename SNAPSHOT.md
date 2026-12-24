@@ -1,8 +1,8 @@
-# Daily Risk Snapshot — 2026-12-21
+# Daily Risk Snapshot — 2026-12-22
 
-**Best mover:** GE (+2.88%)
-**Worst mover:** AMD (-1.54%)
-**Top risk-adjusted performer (trailing 252 days):** AMD (Sharpe 1.52)
+**Best mover:** XOM (+1.78%)
+**Worst mover:** AMD (-5.80%)
+**Top risk-adjusted performer (trailing 252 days):** CSCO (Sharpe 1.43)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
 **No new anomaly flags today.**
