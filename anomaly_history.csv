@@ -1,7 +1,6 @@
 trade_date,symbol,event
-2024-01-26,INTC,newly_flagged
-2024-01-26,V,newly_flagged
 2024-01-29,TSLA,newly_flagged
+2024-01-29,V,newly_flagged
 2024-01-30,BAC,newly_flagged
 2024-01-30,GE,newly_flagged
 2024-01-30,JPM,newly_flagged
