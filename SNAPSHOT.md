@@ -1,8 +1,8 @@
-# Daily Risk Snapshot — 2026-12-29
+# Daily Risk Snapshot — 2026-12-30
 
-**Best mover:** CSCO (+2.08%)
-**Worst mover:** INTC (-1.61%)
-**Top risk-adjusted performer (trailing 252 days):** CSCO (Sharpe 1.52)
+**Best mover:** CSCO (+1.80%)
+**Worst mover:** NVDA (-2.46%)
+**Top risk-adjusted performer (trailing 252 days):** CSCO (Sharpe 1.57)
 **Highest tail risk:** AMD (1-day 99% historical VaR 12.04%, CVaR 15.94%)
 
 **No new anomaly flags today.**
