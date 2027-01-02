@@ -1,6 +1,4 @@
 trade_date,symbol,event
-2024-02-01,ABBV,newly_flagged
-2024-02-01,WMT,newly_flagged
 2024-02-02,AMZN,newly_flagged
 2024-02-02,META,newly_flagged
 2024-02-06,JNJ,newly_flagged
